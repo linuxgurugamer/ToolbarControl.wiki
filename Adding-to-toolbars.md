@@ -18,21 +18,21 @@ The following corresponds to the same parameter in the AddModApplication() metho
 
     visibleInScenes        The values are the same as stock ApplicationLauncher.AppScenes.  The mod will use this to build the appropriate values for the Blizzy toolbar
 
-Icons
-    largeToolbarIcon    used for the stock toolbar
-    smallToolbarIcon    Used for the Blizzy toolbar
+Icons  
+    largeToolbarIcon    used for the stock toolbar  
+    smallToolbarIcon    Used for the Blizzy toolbar  
 
-If used, the following will be used to change the icon depending on whether it is active or not
-    largeToolbarIconActive        large is used for the stock toolbar
-    largeToolbarIconInactive
+If used, the following will be used to change the icon depending on whether it is active or not  
+    largeToolbarIconActive        large is used for the stock toolbar  
+    largeToolbarIconInactive  
 
-    smallToolbarIconActive        small is used for Blizzy toolbar
-    smallToolbarIconInactive
+    smallToolbarIconActive        small is used for Blizzy toolbar  
+    smallToolbarIconInactive  
 
-The following are used by the Blizzy toolbar only
-    NameSpace                    Namespace of the mod
-    toolbarId                    unique id for the toolbar
-    tooltip                        tooltip which is shown when hovering the mouse over the button
+The following are used by the Blizzy toolbar only  
+    NameSpace                    Namespace of the mod  
+    toolbarId                    unique id for the toolbar  
+    tooltip                        tooltip which is shown when hovering the mouse over the button  
 
 
 `
