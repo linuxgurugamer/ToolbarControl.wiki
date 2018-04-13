@@ -7,14 +7,14 @@ the shorter ones don't pass in unneeded parameters
 ## Definitions
 
 The onTrue parameter is unique in that it applies both to the stock toolbar and the Blizzy toolbar.  
-    * onTrue                Corresponds to the onTrue parameter in the AddModApplication() function.  This also corresponds to the blizzyButton.OnClick setting 
+* onTrue                Corresponds to the onTrue parameter in the AddModApplication() function.  This also corresponds to the blizzyButton.OnClick setting 
 
 The following corresponds to the same parameter in the AddModApplication() method  
-    * onFalse    
-*     onHover  
-*     onHoverOut  
-*     onenable  
-*     onDisable  
+* onFalse    
+* onHover  
+* onHoverOut  
+* onenable  
+* onDisable  
 
 * visibleInScenes        The values are the same as stock ApplicationLauncher.AppScenes.  The mod will use this to build the appropriate values for the Blizzy toolbar
 
