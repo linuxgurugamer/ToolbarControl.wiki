@@ -35,8 +35,7 @@ The following are used by the Blizzy toolbar only
 * tooltip                        tooltip which is shown when hovering the mouse over the button  
 
 
-`
-public void AddToAllToolbars(TC_ClickHandler onTrue, TC_ClickHandler onFalse,
+`public void AddToAllToolbars(TC_ClickHandler onTrue, TC_ClickHandler onFalse,
             ApplicationLauncher.AppScenes visibleInScenes, 
 			string nameSpace, string toolbarId, 
 			string largeToolbarIcon, string smallToolbarIcon, 
